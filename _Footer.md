@@ -1,4 +1,3 @@
-### UNI KIT 제작 담당
 - **UI/UX 기획/설계** <br>
 정인영 ([uiux.jiy@gmail.com](mailto:uiux.jiy@gmail.com))
 - **UI/UX 디자인** <br>
