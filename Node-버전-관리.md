@@ -224,6 +224,3 @@ node-env를 통해 생성된 env 디렉토리는 `.gitignore`에 등록하여 Gi
       (env)$ nodeenv --requirements=requirements.txt --jobs=4 [새로운 Node 환경 폴더명]
       ```
 ---
-
-<br>
-<br>
