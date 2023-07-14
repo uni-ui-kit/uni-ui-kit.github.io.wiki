@@ -133,7 +133,7 @@ nodeenv를 다운로드 하기 위해 pip3 명령어를 사용하며 해당 명�
     ![](https://github.com/uni-ui-kit/resource/blob/709c35a44a3d07297570ccaf9bffc29f51f9861f/images/wiki/6.png)
 
 
-## 2) 가상 환경으로 구성할 Node 설치
+## 2) 가상 환경 Node 설치
 node-env를 통해 생성된 env 디렉토리는 `.gitignore`에 등록하여 Git history 대상으로 관리되지 않도록 합니다.
     
     
