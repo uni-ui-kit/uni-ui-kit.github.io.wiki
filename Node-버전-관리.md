@@ -206,8 +206,6 @@ node-env를 통해 생성된 env 디렉토리는 `.gitignore`에 등록하여 Gi
         
         ![](https://github.com/uni-ui-kit/resource/blob/709c35a44a3d07297570ccaf9bffc29f51f9861f/images/wiki/9.png)
 
-<br>
-
 ---
 💡 **가상환경 내 설치된 패키지를 새로운 Node 환경에 설치해야 할 경우**
 
