@@ -1,8 +1,4 @@
-# UNI KIT
-
-## 디자인 시스템
-
-### 1. 웹 성능 최적화
+# 1. 웹 성능 최적화
 - 이미지 최적화
     - [Browser-level image lazy loading for the web](https://web.dev/browser-level-image-lazy-loading/)
     - [(번역) 이미지 최적화에 대한 명확한 가이드](https://velog.io/@sehyunny/the-definitive-guide-to-image-optimization)
@@ -18,7 +14,7 @@
 
 <br>
 
-### 2. 모든 스크린 대응
+# 2. 모든 스크린 대응
 - 브라우저 크로스브라우징
     - [Can I use... Support tables for HTML5, CSS3, etc](https://caniuse.com/)
     
@@ -30,7 +26,7 @@
 
 <br>
 
-### 3. 다양한 인터렉션
+# 3. 다양한 인터렉션
 
 - Amimate CSS    
     - [Animate.css | A cross-browser library of CSS animations.](https://animate.style/)
@@ -43,14 +39,14 @@
 
 <br>
 
-### 4. 디자인시스템
+# 4. 디자인시스템
 
 - 디자인시스템 설계
     - [Design systems](https://component.gallery/design-systems/)
 
 <br>
 
-### 5. 서체 제작
+# 5. 서체 제작
 
 - Fonts - Webfont 활용
     - [pretendard 서체](https://github.com/orioncactus/pretendard)
